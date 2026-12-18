@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarina Khan - Payment</title>
+<style>
+body {
+  font-family: Arial;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 5px 20px #ddd;
+}
+.amount {
+  font-size: 40px;
+  color: green;
+  font-weight: bold;
+}
+button {
+  background: #5f2dbd;
+  color: white;
+  border: 0;
+  padding: 16px;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 17px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Jarina Khan</h2>
+<p>Payment Request</p>
+<div class="amount">₹499</div>
+<p>UPI ID: jarina35557@ybl</p>
+<button onclick="location.href='upi://pay?pa=jarina35557@ybl&pn=Jarina%20Khan&am=499&cu=INR'">
+Pay ₹499 Now
+</button>
+<p>Verify receiver details before payment.</p>
+</div>
+</body>
+</html>
